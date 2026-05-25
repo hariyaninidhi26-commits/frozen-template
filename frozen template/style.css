@@ -1,0 +1,240 @@
+*{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:Arial, Helvetica, sans-serif;
+    }
+
+    body{
+      background:#fff;
+    }
+
+    /* HEADER */
+
+    header{
+      width:100%;
+      background:#ede8ea;
+      padding:25px 8%;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+    }
+
+    .logo{
+      font-size:55px;
+      font-weight:bold;
+      color:#d62b70;
+    }
+
+    .logo span{
+      color:#c5c400;
+    }
+
+    nav a{
+      text-decoration:none;
+      margin-left:45px;
+      color:#6b4f45;
+      font-size:20px;
+      transition:.3s;
+    }
+
+    nav a:hover,
+    nav .active{
+      color:#d62b70;
+    }
+
+    /* HERO SECTION */
+
+    .hero{
+      position:relative;
+      width:100%;
+      height:700px;
+      overflow:hidden;
+      background:#fff;
+    }
+
+    .hero img{
+      width:100%;
+      height:100%;
+      object-fit:cover;
+    }
+
+    .circle{
+      width:180px;
+      height:180px;
+      background:#d62b70;
+      border:12px solid #bcc500;
+      border-radius:50%;
+
+      position:absolute;
+      right:180px;
+      bottom:20px;
+
+      display:flex;
+      justify-content:center;
+      align-items:center;
+    }
+
+    .circle h2{
+      color:#fff;
+      text-align:center;
+      font-size:38px;
+      line-height:1.2;
+      font-weight:normal;
+    }
+
+    /* PRODUCT SECTION */
+
+    .product{
+      width:100%;
+      background:#ece8e8;
+      padding:60px 8%;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      gap:50px;
+    }
+
+    .product-text h4{
+      color:#6f544a;
+      font-size:20px;
+      margin-bottom:20px;
+    }
+
+    .product-text h1{
+      color:#d62b70;
+      font-size:55px;
+      margin-bottom:30px;
+    }
+
+    .product-text p{
+      color:#6f544a;
+      font-size:20px;
+      line-height:1.8;
+      max-width:650px;
+    }
+
+    .product-text a{
+      color:#6f544a;
+    }
+    .product-text a:hover{
+        color: rgb(201, 201, 26);
+    }
+    .product img{
+      width:350px;
+    }
+
+    /* ICON SECTION */
+
+    .icons-section{
+      width:100%;
+      background:#c5c400;
+      padding:55px 8%;
+
+      display:flex;
+      justify-content:space-around;
+      align-items:center;
+      flex-wrap:wrap;
+      gap:40px;
+    }
+
+    .icon-box{
+      text-align:center;
+      color:#fff;
+    }
+
+    .icon-box i{
+      font-size:50px;
+      margin-bottom:20px;
+    }
+
+    .icon-box h3{
+      font-size:22px;
+      font-weight:normal;
+    }
+
+    /* FOOTER */
+
+    footer{
+      width:100%;
+      background:#d62b70;
+      padding:80px 20px;
+      text-align:center;
+      color:#fff;
+    }
+
+    .social{
+      margin-bottom:40px;
+    }
+
+    .social i{
+      width:50px;
+      height:50px;
+      line-height:50px;
+      background:#fff;
+      color:#d62b70;
+      font-size:24px;
+      margin:0 10px;
+      border-radius:5px;
+      cursor:pointer;
+      transition:.3s;
+    }
+
+    .social i:hover{
+      transform:translateY(-5px);
+    }
+
+    footer p{
+      font-size:18px;
+    }
+
+    /* RESPONSIVE */
+
+    @media(max-width:900px){
+
+      header{
+        flex-direction:column;
+        gap:20px;
+      }
+
+      nav a{
+        margin:0 10px;
+        font-size:16px;
+      }
+
+      .logo{
+        font-size:42px;
+      }
+
+      .hero{
+        height:450px;
+      }
+
+      .circle{
+        width:130px;
+        height:130px;
+        right:20px;
+      }
+
+      .circle h2{
+        font-size:24px;
+      }
+
+      .product{
+        flex-direction:column;
+        text-align:center;
+      }
+
+      .product-text h1{
+        font-size:38px;
+      }
+
+      .product img{
+        width:250px;
+      }
+
+      .icons-section{
+        flex-direction:column;
+      }
+
+    }
